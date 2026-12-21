@@ -1,3 +1,8 @@
+> **⚠️ このリポジトリはアーカイブ済み（Read-Only）です**
+>
+> **Drop 113** にて [`sibw-dev/Giin`](https://github.com/sibw-dev/Giin) の [`fundmesh/`](https://github.com/sibw-dev/Giin/tree/main/fundmesh) ディレクトリへコミット履歴付きでモノレポ統合しました。
+> 今後の開発・Issue・Pull Request は [`sibw-dev/Giin`](https://github.com/sibw-dev/Giin) で行ってください。
+
 # FundMesh — 政治資金フロー ネットワーク可視化
 
 総務省公表の政治資金収支報告書データ（`D:\dev\Giin\data\political_funds_public.db` 由来）をもとに、各政治団体の**収入（IN）と支出（OUT）の両方**を可視化するスタンドアロン Web アプリケーションです。
